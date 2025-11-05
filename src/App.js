@@ -11,9 +11,10 @@ import Card from 'react-bootstrap/Card';
 import NavDropdown from 'react-bootstrap/NavDropdown';
 import Nav from 'react-bootstrap/Nav';
 import Button from 'react-bootstrap/Button';
-
+import Form from 'react-bootstrap/Form'; 
 // Importation du fichier de styles personnalisés
 import './App.css';
+
 
 // Définition du composant principal App
 function App() {
@@ -113,7 +114,27 @@ function App() {
             <Button variant="primary">Go somewhere</Button>
           </Card.Body>
         </Card>
+      </div> 
+      
+            {/* ------------------ FORMULAIRE ------------------ */}
+            
+             <Form className='mt-5 mb-5'>
+      <Form.Group className="mb-3" controlId="formEmail">
+        <Form.Label>Adresse e-mail</Form.Label>
+        <Form.Control type="email" placeholder="nom@example.com" required />
+      </Form.Group>
+
+      <Form.Group className="mb-3" controlId="formMessage">
+        <Form.Label>Votre message</Form.Label>
+        <Form.Control as="textarea" rows={3} placeholder="Écrivez votre message ici..." required />
+      </Form.Group>
+
+      <div className="text-center">
+        <Button variant="primary" type="submit">
+          Envoyer
+        </Button>
       </div>
+    </Form>
 
       {/* ------------------ PIED DE PAGE ------------------ */}
       <div className="text-center">
